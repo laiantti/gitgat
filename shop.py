@@ -8,3 +8,8 @@ if hinta<3:
 else:
     print("iso hinta")
 
+
+print("Tervetuloa uudestaan. " \
+"Mukava kun kävit")
+
+
